@@ -1,0 +1,50 @@
+body {
+    background-color: #FFFACD; 
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+.caixa {
+    background-color: #FFFFFF; 
+    border: 4px dashed #FF69B4; 
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+}
+h2 {
+    color: #FF1493; 
+    font-size: 34px;
+    margin-top: 0;
+}
+h1 {
+
+    color: #FF8C00; 
+    font-size: 22px;
+}
+
+.texto-roxo {
+    color:purple !important;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.texto-verde {
+    color: #008B8B; 
+    font-size: 18px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #32CD32; 
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 2px solid #0000FF;
+}
